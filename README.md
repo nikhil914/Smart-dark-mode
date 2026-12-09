@@ -108,8 +108,8 @@ toggle) and "Set Smart Dark Mode theme", which can be used in Focus or time-of-d
 Safari cannot wake an extension from an app, so the extension picks up these commands
 within a minute, or at once when you switch tabs.
 
-Releasing to every store is described in `docs/RELEASE.md`. The privacy policy is
-`docs/PRIVACY.md`, and the store texts are in `docs/store/`.
+Releasing to every store is described in `docs/RELEASE.md`. The privacy policy is at
+https://nikhil914.github.io/smart-dark-mode/privacy/, and the store texts are in `docs/store/`.
 
 ## Keyboard shortcuts
 
