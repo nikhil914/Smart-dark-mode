@@ -8,7 +8,9 @@ up to the upload is automated.
 1. Set the version in `apps/extension/package.json` and `MARKETING_VERSION` in
    `apps/safari-host/project.yml`. Raise `CURRENT_PROJECT_VERSION` too.
 2. Run the checks: `pnpm lint && pnpm typecheck && pnpm test`, then build and run
-   `pnpm --filter @sdm/harness features`.
+   `pnpm --filter @sdm/harness features`. Lint the Firefox package the way AMO does:
+   `npx web-ext lint -s apps/extension/.output/firefox-mv3`. Expect 0 errors and the four
+   third-party warnings described in the reviewer notes in `docs/store/LISTING.md`.
 3. Refresh the store images if the UI changed: `node tests/harness/assets.mjs`.
 4. Merge to `main`. Then, on GitHub, open **Actions > Release > Run workflow** and run it
    on `main`. Pushing a tag such as `v0.1.0` works too. The workflow runs the checks and
@@ -30,7 +32,8 @@ up to the upload is automated.
 ## 2. Chrome Web Store
 
 Developer account: one-time USD 5 fee. Upload `*-chrome.zip` in the developer dashboard.
-Copy the listing text, single purpose, permission justifications and data disclosures from
+Privacy policy URL: https://nikhil914.github.io/smart-dark-mode/privacy/. Copy the
+listing text, single purpose, permission justifications and data disclosures from
 `docs/store/LISTING.md`. Add the store icon, screenshots and the 440x280 tile from
 `docs/store/screenshots/`.
 

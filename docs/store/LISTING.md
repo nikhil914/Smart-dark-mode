@@ -86,7 +86,8 @@ Shows websites in dark colours, with controls for how and where that happens.
   chooses where it applies.
 - `storage`: settings and site rules.
 - `tabs`: read the current tab's address to show and change its rule in the popup and badge.
-- `alarms`: schedule switching and a daily download of the signed site fixes file.
+- `alarms`: switch dark mode on and off at the times the user schedules. Later versions also
+  use it for a daily check for signed site fixes updates.
 - `scripting`: register styles that apply before first paint, so there is no white flash.
 - `contextMenus`: "Dark mode on this site", "Fix this element" and "Open PDF in dark viewer".
 - `declarativeNetRequestWithHostAccess`: redirect PDF addresses to the built-in dark viewer.
@@ -113,6 +114,12 @@ Paste into "Notes to Reviewer" when uploading:
 > To test: open any website. It turns dark. The toolbar popup changes the mode per site.
 > Open a PDF link to see the dark PDF viewer.
 
+## Test instructions (Chrome, optional field)
+
+> No account or login is needed. Install, open any website and it turns dark. Click the
+> toolbar icon to change the mode, theme and sliders for that site. Right-click a page for
+> "Fix this element". Open any link to a .pdf file to see the dark PDF viewer.
+
 ## Data use disclosures
 
 Chrome and Edge: collects no user data in any category, so leave every box unticked. Tick
@@ -124,7 +131,7 @@ listing. Nothing to fill in.
 
 ## Privacy policy URL
 
-https://github.com/nikhil914/smart-dark-mode/blob/main/docs/PRIVACY.md
+https://nikhil914.github.io/smart-dark-mode/privacy/
 
 ## Homepage URL
 
