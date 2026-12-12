@@ -51,8 +51,8 @@ Needs the Apple Developer Program (USD 99 a year) and a Mac with Xcode 16.
    Connect. Use the App Store extras in `docs/store/LISTING.md`. App Store screenshots must
    come from a device or simulator, at the sizes listed there.
 
-The **Safari app** workflow builds both apps unsigned on every pull request, so the step
-above only adds signing.
+CI builds the Safari web extension on Linux but not the Xcode apps, so build both apps in
+Xcode before archiving.
 
 ## 6. Site fixes
 
